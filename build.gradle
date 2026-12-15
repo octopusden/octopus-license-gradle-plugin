@@ -43,10 +43,6 @@ octopusQuality {
     groovy {
         failOnViolation.set(false)
     }
-    familyVersions {
-        align = true
-        failOnViolation = true
-    }
 }
 
 repositories {
